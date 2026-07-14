@@ -27,7 +27,7 @@ export interface JobStatus {
   metadata?: VideoMetadata | null;
 }
 
-const API_BASE = 'http://localhost:4000/api';
+const API_BASE = 'https://ai-shorts-backend-o06a.onrender.com/api';
 
 @Injectable({ providedIn: 'root' })
 export class GeneratorService {
